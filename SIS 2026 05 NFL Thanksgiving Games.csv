@@ -1,0 +1,236 @@
+season,date,away_team,away_score,home_team,home_score,winner,stadium
+1920,1920-11-25,Canton Bulldogs,0,Akron Pros,7,Akron Pros,
+1920,1920-11-25,Decatur Staleys,6,Chicago Tigers,0,Decatur Staleys,
+1920,1920-11-25,Detroit Heralds,0,Dayton Triangles,28,Dayton Triangles,
+1920,1920-11-25,Columbus Panhandles,0,Elyria Athletics,0,Tie,
+1920,1920-11-25,Hammond Pros,0,Chicago Boosters,27,Chicago Boosters,
+1920,1920-11-25,All-Tonawanda,14,Rochester Jeffersons,3,All-Tonawanda,
+1921,1921-11-24,Canton Bulldogs,14,Akron Pros,0,Canton Bulldogs,
+1921,1921-11-24,Buffalo All-Americans,7,Chicago Staleys,6,Buffalo All-Americans,
+1922,1922-11-30,Buffalo All-Americans,21,Rochester Jeffersons,0,Buffalo All-Americans,
+1922,1922-11-30,Chicago Bears,0,Chicago Cardinals,6,Chicago Cardinals,
+1922,1922-11-30,Milwaukee Badgers,0,Racine Legion,3,Racine Legion,
+1922,1922-11-30,Oorang Indians,18,Columbus Panhandles,6,Oorang Indians,
+1922,1922-11-30,Akron Pros,0,Canton Bulldogs,14,Canton Bulldogs,
+1923,1923-11-29,Toledo Maroons,0,Canton Bulldogs,28,Canton Bulldogs,
+1923,1923-11-29,Chicago Cardinals,0,Chicago Bears,3,Chicago Bears,
+1923,1923-11-29,Hammond Pros,0,Green Bay Packers,19,Green Bay Packers,
+1923,1923-11-29,Milwaukee Badgers,16,Racine Legion,0,Milwaukee Badgers,
+1923,1923-11-29,Buffalo All-Americans,0,Akron Pros,2,Akron Pros,
+1924,1924-11-27,Buffalo Bisons,0,Akron Pros,22,Akron Pros,
+1924,1924-11-27,Chicago Bears,21,Chicago Cardinals,0,Chicago Bears,
+1924,1924-11-27,Dayton Triangles,7,Frankford Yellow Jackets,32,Frankford Yellow Jackets,
+1924,1924-11-27,Milwaukee Badgers,10,Cleveland Bulldogs,53,Cleveland Bulldogs,
+1924,1924-11-27,Green Bay Packers,17,Kansas City Blues,6,Green Bay Packers,
+1925,1925-11-26,Chicago Cardinals,0,Chicago Bears,0,Tie,
+1925,1925-11-26,Kansas City Cowboys,17,Cleveland Bulldogs,0,Kansas City Cowboys,
+1925,1925-11-26,Rock Island Independents,6,Detroit Panthers,3,Rock Island Independents,
+1925,1925-11-26,Green Bay Packers,0,Pottsville Maroons,31,Pottsville Maroons,
+1926,1926-11-25,New York Giants,17,Brooklyn Lions,0,New York Giants,
+1926,1926-11-25,Los Angeles Buccaneers,9,Detroit Panthers,6,Los Angeles Buccaneers,
+1926,1926-11-25,Chicago Cardinals,0,Chicago Bears,0,Tie,
+1926,1926-11-25,Green Bay Packers,14,Frankford Yellow Jackets,20,Frankford Yellow Jackets,
+1926,1926-11-25,Providence Steam Roller,0,Pottsville Maroons,8,Pottsville Maroons,
+1926,1926-11-25,Akron Pros,0,Canton Bulldogs,0,Tie,
+1927,1927-11-24,Chicago Cardinals,3,Chicago Bears,0,Chicago Cardinals,
+1927,1927-11-24,Providence Steam Roller,0,Pottsville Maroons,6,Pottsville Maroons,
+1927,1927-11-24,Green Bay Packers,17,Frankford Yellow Jackets,9,Green Bay Packers,
+1927,1927-11-24,Cleveland Bulldogs,30,New York Yankees,19,Cleveland Bulldogs,
+1928,1928-11-29,Providence Steam Roller,7,Pottsville Maroons,0,Providence Steam Roller,
+1928,1928-11-29,Dayton Triangles,0,Detroit Wolverines,33,Detroit Wolverines,University of Detroit Stadium
+1928,1928-11-29,Green Bay Packers,0,Frankford Yellow Jackets,2,Frankford Yellow Jackets,
+1928,1928-11-29,Chicago Cardinals,0,Chicago Bears,34,Chicago Bears,
+1929,1929-11-28,New York Giants,21,Staten Island Stapletons,7,New York Giants,
+1929,1929-11-28,Green Bay Packers,0,Frankford Yellow Jackets,0,Tie,
+1929,1929-11-28,Chicago Cardinals,40,Chicago Bears,6,Chicago Cardinals,
+1930,1930-11-27,New York Giants,6,Staten Island Stapletons,7,Staten Island Stapletons,
+1930,1930-11-27,Providence Steam Roller,12,Brooklyn Dodgers,33,Brooklyn Dodgers,
+1930,1930-11-27,Green Bay Packers,25,Frankford Yellow Jackets,7,Green Bay Packers,
+1930,1930-11-27,Chicago Cardinals,0,Chicago Bears,6,Chicago Bears,
+1931,1931-11-26,Green Bay Packers,38,Providence Steam Roller,7,Green Bay Packers,
+1931,1931-11-26,New York Giants,6,Staten Island Stapletons,9,Staten Island Stapletons,
+1931,1931-11-26,Chicago Cardinals,7,Chicago Bears,18,Chicago Bears,
+1932,1932-11-24,Chicago Cardinals,0,Chicago Bears,34,Chicago Bears,
+1932,1932-11-24,Green Bay Packers,7,Brooklyn Dodgers,0,Green Bay Packers,
+1932,1932-11-24,New York Giants,13,Staten Island Stapletons,13,Tie,
+1933,1933-11-30,Chicago Bears,22,Chicago Cardinals,6,Chicago Bears,
+1933,1933-11-30,New York Giants,10,Brooklyn Dodgers,0,New York Giants,
+1934,1934-11-29,Green Bay Packers,0,Chicago Cardinals,6,Chicago Cardinals,
+1934,1934-11-29,Chicago Bears,19,Detroit Lions,16,Chicago Bears,University of Detroit Stadium
+1934,1934-11-29,New York Giants,27,Brooklyn Dodgers,0,New York Giants,
+1935,1935-11-28,New York Giants,21,Brooklyn Dodgers,0,New York Giants,
+1935,1935-11-28,Green Bay Packers,7,Chicago Cardinals,9,Chicago Cardinals,
+1935,1935-11-28,Chicago Bears,2,Detroit Lions,14,Detroit Lions,University of Detroit Stadium
+1936,1936-11-26,Chicago Bears,7,Detroit Lions,13,Detroit Lions,University of Detroit Stadium
+1936,1936-11-26,New York Giants,14,Brooklyn Dodgers,0,New York Giants,
+1937,1937-11-25,Chicago Bears,13,Detroit Lions,0,Chicago Bears,University of Detroit Stadium
+1937,1937-11-25,New York Giants,13,Brooklyn Dodgers,13,Tie,
+1938,1938-11-24,Chicago Bears,7,Detroit Lions,14,Detroit Lions,Tiger Stadium
+1938,1938-11-24,New York Giants,7,Brooklyn Dodgers,7,Tie,
+1939,1939-11-23,Pittsburgh Steelers,14,Philadelphia Eagles,17,Philadelphia Eagles,
+1940,1940-11-28,Pittsburgh Steelers,7,Philadelphia Eagles,0,Pittsburgh Steelers,
+1945,1945-11-22,Cleveland Rams,28,Detroit Lions,21,Cleveland Rams,Tiger Stadium
+1946,1946-11-28,Boston Yanks,34,Detroit Lions,10,Boston Yanks,Tiger Stadium
+1947,1947-11-27,Chicago Bears,34,Detroit Lions,14,Chicago Bears,Tiger Stadium
+1948,1948-11-25,Chicago Cardinals,28,Detroit Lions,14,Chicago Cardinals,Tiger Stadium
+1949,1949-11-24,Chicago Bears,28,Detroit Lions,7,Chicago Bears,Tiger Stadium
+1950,1950-11-23,New York Yanks,14,Detroit Lions,49,Detroit Lions,Tiger Stadium
+1950,1950-11-23,Pittsburgh Steelers,28,Chicago Cardinals,17,Pittsburgh Steelers,
+1951,1951-11-22,Green Bay Packers,35,Detroit Lions,52,Detroit Lions,Tiger Stadium
+1952,1952-11-27,Green Bay Packers,24,Detroit Lions,48,Detroit Lions,Tiger Stadium
+1952,1952-11-27,Chicago Bears,23,Dallas Texans,27,Dallas Texans,Rubber Bowl (Akron OH)
+1953,1953-11-26,Green Bay Packers,15,Detroit Lions,34,Detroit Lions,Tiger Stadium
+1954,1954-11-25,Green Bay Packers,24,Detroit Lions,28,Detroit Lions,Tiger Stadium
+1955,1955-11-24,Green Bay Packers,10,Detroit Lions,24,Detroit Lions,Tiger Stadium
+1956,1956-11-22,Green Bay Packers,24,Detroit Lions,20,Green Bay Packers,Tiger Stadium
+1957,1957-11-28,Green Bay Packers,6,Detroit Lions,18,Detroit Lions,Tiger Stadium
+1958,1958-11-27,Green Bay Packers,14,Detroit Lions,24,Detroit Lions,Tiger Stadium
+1959,1959-11-26,Green Bay Packers,24,Detroit Lions,17,Green Bay Packers,Tiger Stadium
+1960,1960-11-24,Green Bay Packers,10,Detroit Lions,23,Detroit Lions,Tiger Stadium
+1961,1961-11-23,Green Bay Packers,17,Detroit Lions,9,Green Bay Packers,Tiger Stadium
+1962,1962-11-22,Green Bay Packers,14,Detroit Lions,26,Detroit Lions,Tiger Stadium
+1963,1963-11-28,Green Bay Packers,13,Detroit Lions,13,Tie,Tiger Stadium
+1964,1964-11-26,Chicago Bears,27,Detroit Lions,24,Chicago Bears,Tiger Stadium
+1965,1965-11-25,Baltimore Colts,24,Detroit Lions,24,Tie,Tiger Stadium
+1966,1966-11-24,San Francisco 49ers,41,Detroit Lions,14,San Francisco 49ers,Tiger Stadium
+1966,1966-11-24,Cleveland Browns,14,Dallas Cowboys,26,Dallas Cowboys,
+1967,1967-11-23,Los Angeles Rams,31,Detroit Lions,7,Los Angeles Rams,Tiger Stadium
+1967,1967-11-23,St. Louis Cardinals,21,Dallas Cowboys,46,Dallas Cowboys,
+1968,1968-11-28,Philadelphia Eagles,12,Detroit Lions,0,Philadelphia Eagles,Tiger Stadium
+1968,1968-11-28,Washington Redskins,20,Dallas Cowboys,29,Dallas Cowboys,
+1969,1969-11-27,Minnesota Vikings,27,Detroit Lions,0,Minnesota Vikings,Tiger Stadium
+1969,1969-11-27,San Francisco 49ers,24,Dallas Cowboys,24,Tie,
+1970,1970-11-26,Oakland Raiders,14,Detroit Lions,28,Detroit Lions,Tiger Stadium
+1970,1970-11-26,Green Bay Packers,3,Dallas Cowboys,16,Dallas Cowboys,
+1971,1971-11-25,Kansas City Chiefs,21,Detroit Lions,32,Detroit Lions,Tiger Stadium
+1971,1971-11-25,Los Angeles Rams,21,Dallas Cowboys,28,Dallas Cowboys,
+1972,1972-11-23,New York Jets,20,Detroit Lions,37,Detroit Lions,Tiger Stadium
+1972,1972-11-23,San Francisco 49ers,31,Dallas Cowboys,10,San Francisco 49ers,
+1973,1973-11-22,Washington Redskins,20,Detroit Lions,0,Washington Redskins,Tiger Stadium
+1973,1973-11-22,Miami Dolphins,14,Dallas Cowboys,7,Miami Dolphins,
+1974,1974-11-28,Denver Broncos,31,Detroit Lions,27,Denver Broncos,Tiger Stadium
+1974,1974-11-28,Washington Redskins,23,Dallas Cowboys,24,Dallas Cowboys,
+1975,1975-11-27,Los Angeles Rams,20,Detroit Lions,0,Los Angeles Rams,Pontiac Silverdome
+1975,1975-11-27,Buffalo Bills,32,St. Louis Cardinals,14,Buffalo Bills,
+1976,1976-11-25,Buffalo Bills,14,Detroit Lions,27,Detroit Lions,Pontiac Silverdome
+1976,1976-11-25,St. Louis Cardinals,14,Dallas Cowboys,19,Dallas Cowboys,Texas Stadium
+1977,1977-11-24,Chicago Bears,31,Detroit Lions,14,Chicago Bears,Pontiac Silverdome
+1977,1977-11-24,Miami Dolphins,55,St. Louis Cardinals,14,Miami Dolphins,
+1978,1978-11-23,Denver Broncos,14,Detroit Lions,17,Detroit Lions,Pontiac Silverdome
+1978,1978-11-23,Washington Redskins,10,Dallas Cowboys,37,Dallas Cowboys,Texas Stadium
+1979,1979-11-22,Chicago Bears,0,Detroit Lions,20,Detroit Lions,Pontiac Silverdome
+1979,1979-11-22,Houston Oilers,30,Dallas Cowboys,24,Houston Oilers,Texas Stadium
+1980,1980-11-27,Chicago Bears,23,Detroit Lions,17,Chicago Bears,Pontiac Silverdome
+1980,1980-11-27,Seattle Seahawks,7,Dallas Cowboys,51,Dallas Cowboys,Texas Stadium
+1981,1981-11-26,Kansas City Chiefs,10,Detroit Lions,27,Detroit Lions,Pontiac Silverdome
+1981,1981-11-26,Chicago Bears,9,Dallas Cowboys,10,Dallas Cowboys,Texas Stadium
+1982,1982-11-25,New York Giants,13,Detroit Lions,6,New York Giants,Pontiac Silverdome
+1982,1982-11-25,Cleveland Browns,14,Dallas Cowboys,31,Dallas Cowboys,Texas Stadium
+1983,1983-11-24,Pittsburgh Steelers,3,Detroit Lions,45,Detroit Lions,Pontiac Silverdome
+1983,1983-11-24,St. Louis Cardinals,17,Dallas Cowboys,35,Dallas Cowboys,Texas Stadium
+1984,1984-11-22,Green Bay Packers,28,Detroit Lions,31,Detroit Lions,Pontiac Silverdome
+1984,1984-11-22,New England Patriots,17,Dallas Cowboys,20,Dallas Cowboys,Texas Stadium
+1985,1985-11-28,New York Jets,20,Detroit Lions,31,Detroit Lions,Pontiac Silverdome
+1985,1985-11-28,St. Louis Cardinals,17,Dallas Cowboys,35,Dallas Cowboys,Texas Stadium
+1986,1986-11-27,Green Bay Packers,44,Detroit Lions,40,Green Bay Packers,Pontiac Silverdome
+1986,1986-11-27,Seattle Seahawks,31,Dallas Cowboys,14,Seattle Seahawks,Texas Stadium
+1987,1987-11-26,Kansas City Chiefs,27,Detroit Lions,20,Kansas City Chiefs,Pontiac Silverdome
+1987,1987-11-26,Minnesota Vikings,44,Dallas Cowboys,38,Minnesota Vikings,Texas Stadium
+1988,1988-11-24,Minnesota Vikings,23,Detroit Lions,0,Minnesota Vikings,Pontiac Silverdome
+1988,1988-11-24,Houston Oilers,25,Dallas Cowboys,17,Houston Oilers,Texas Stadium
+1989,1989-11-23,Cleveland Browns,10,Detroit Lions,13,Detroit Lions,Pontiac Silverdome
+1989,1989-11-23,Philadelphia Eagles,27,Dallas Cowboys,0,Philadelphia Eagles,Texas Stadium
+1990,1990-11-22,Denver Broncos,27,Detroit Lions,40,Detroit Lions,Pontiac Silverdome
+1990,1990-11-22,Washington Redskins,17,Dallas Cowboys,27,Dallas Cowboys,Texas Stadium
+1991,1991-11-28,Chicago Bears,6,Detroit Lions,16,Detroit Lions,Pontiac Silverdome
+1991,1991-11-28,Pittsburgh Steelers,10,Dallas Cowboys,20,Dallas Cowboys,Texas Stadium
+1992,1992-11-26,Houston Oilers,24,Detroit Lions,21,Houston Oilers,Pontiac Silverdome
+1992,1992-11-26,New York Giants,3,Dallas Cowboys,30,Dallas Cowboys,Texas Stadium
+1993,1993-11-25,Chicago Bears,10,Detroit Lions,6,Chicago Bears,Pontiac Silverdome
+1993,1993-11-25,Miami Dolphins,16,Dallas Cowboys,14,Miami Dolphins,Texas Stadium
+1994,1994-11-24,Buffalo Bills,21,Detroit Lions,35,Detroit Lions,Pontiac Silverdome
+1994,1994-11-24,Green Bay Packers,31,Dallas Cowboys,42,Dallas Cowboys,Texas Stadium
+1995,1995-11-23,Minnesota Vikings,38,Detroit Lions,44,Detroit Lions,Pontiac Silverdome
+1995,1995-11-23,Kansas City Chiefs,12,Dallas Cowboys,24,Dallas Cowboys,Texas Stadium
+1996,1996-11-28,Kansas City Chiefs,28,Detroit Lions,24,Kansas City Chiefs,Pontiac Silverdome
+1996,1996-11-28,Washington Redskins,10,Dallas Cowboys,21,Dallas Cowboys,Texas Stadium
+1997,1997-11-27,Chicago Bears,20,Detroit Lions,55,Detroit Lions,Pontiac Silverdome
+1997,1997-11-27,Tennessee Oilers,27,Dallas Cowboys,14,Tennessee Oilers,Texas Stadium
+1998,1998-11-26,Pittsburgh Steelers,16,Detroit Lions,19,Detroit Lions,Pontiac Silverdome
+1998,1998-11-26,Minnesota Vikings,46,Dallas Cowboys,36,Minnesota Vikings,Texas Stadium
+1999,1999-11-25,Chicago Bears,17,Detroit Lions,21,Detroit Lions,Pontiac Silverdome
+1999,1999-11-25,Miami Dolphins,0,Dallas Cowboys,20,Dallas Cowboys,Texas Stadium
+2000,2000-11-23,New England Patriots,9,Detroit Lions,34,Detroit Lions,Pontiac Silverdome
+2000,2000-11-23,Minnesota Vikings,27,Dallas Cowboys,15,Minnesota Vikings,Texas Stadium
+2001,2001-11-22,Green Bay Packers,29,Detroit Lions,27,Green Bay Packers,Pontiac Silverdome
+2001,2001-11-22,Denver Broncos,26,Dallas Cowboys,24,Denver Broncos,Texas Stadium
+2002,2002-11-28,New England Patriots,20,Detroit Lions,12,New England Patriots,Ford Field
+2002,2002-11-28,Washington Redskins,20,Dallas Cowboys,27,Dallas Cowboys,Texas Stadium
+2003,2003-11-27,Green Bay Packers,14,Detroit Lions,22,Detroit Lions,Ford Field
+2003,2003-11-27,Miami Dolphins,40,Dallas Cowboys,21,Miami Dolphins,Texas Stadium
+2004,2004-11-25,Indianapolis Colts,41,Detroit Lions,9,Indianapolis Colts,Ford Field
+2004,2004-11-25,Chicago Bears,7,Dallas Cowboys,21,Dallas Cowboys,Texas Stadium
+2005,2005-11-24,Atlanta Falcons,27,Detroit Lions,7,Atlanta Falcons,Ford Field
+2005,2005-11-24,Denver Broncos,24,Dallas Cowboys,21,Denver Broncos,Texas Stadium
+2006,2006-11-23,Miami Dolphins,27,Detroit Lions,10,Miami Dolphins,Ford Field
+2006,2006-11-23,Tampa Bay Buccaneers,10,Dallas Cowboys,38,Dallas Cowboys,Texas Stadium
+2006,2006-11-23,Denver Broncos,10,Kansas City Chiefs,19,Kansas City Chiefs,
+2007,2007-11-22,Green Bay Packers,37,Detroit Lions,26,Green Bay Packers,Ford Field
+2007,2007-11-22,New York Jets,3,Dallas Cowboys,34,Dallas Cowboys,Texas Stadium
+2007,2007-11-22,Indianapolis Colts,31,Atlanta Falcons,13,Indianapolis Colts,
+2008,2008-11-27,Tennessee Titans,47,Detroit Lions,10,Tennessee Titans,Ford Field
+2008,2008-11-27,Seattle Seahawks,9,Dallas Cowboys,34,Dallas Cowboys,Texas Stadium
+2008,2008-11-27,Arizona Cardinals,20,Philadelphia Eagles,48,Philadelphia Eagles,
+2009,2009-11-26,Green Bay Packers,34,Detroit Lions,12,Green Bay Packers,Ford Field
+2009,2009-11-26,Oakland Raiders,7,Dallas Cowboys,24,Dallas Cowboys,AT&T Stadium
+2009,2009-11-26,New York Giants,6,Denver Broncos,26,Denver Broncos,
+2010,2010-11-25,New England Patriots,45,Detroit Lions,24,New England Patriots,Ford Field
+2010,2010-11-25,New Orleans Saints,30,Dallas Cowboys,27,New Orleans Saints,AT&T Stadium
+2010,2010-11-25,Cincinnati Bengals,10,New York Jets,26,New York Jets,
+2011,2011-11-24,Green Bay Packers,27,Detroit Lions,15,Green Bay Packers,Ford Field
+2011,2011-11-24,Miami Dolphins,19,Dallas Cowboys,20,Dallas Cowboys,AT&T Stadium
+2011,2011-11-24,San Francisco 49ers,6,Baltimore Ravens,16,Baltimore Ravens,
+2012,2012-11-22,Houston Texans,34,Detroit Lions,31,Houston Texans,Ford Field
+2012,2012-11-22,Washington Redskins,38,Dallas Cowboys,31,Washington Redskins,AT&T Stadium
+2012,2012-11-22,New England Patriots,49,New York Jets,19,New England Patriots,
+2013,2013-11-28,Green Bay Packers,10,Detroit Lions,40,Detroit Lions,Ford Field
+2013,2013-11-28,Oakland Raiders,24,Dallas Cowboys,31,Dallas Cowboys,AT&T Stadium
+2013,2013-11-28,Pittsburgh Steelers,20,Baltimore Ravens,22,Baltimore Ravens,
+2014,2014-11-27,Chicago Bears,17,Detroit Lions,34,Detroit Lions,Ford Field
+2014,2014-11-27,Philadelphia Eagles,33,Dallas Cowboys,10,Philadelphia Eagles,AT&T Stadium
+2014,2014-11-27,Seattle Seahawks,19,San Francisco 49ers,3,Seattle Seahawks,
+2015,2015-11-26,Philadelphia Eagles,14,Detroit Lions,45,Detroit Lions,Ford Field
+2015,2015-11-26,Carolina Panthers,33,Dallas Cowboys,14,Carolina Panthers,AT&T Stadium
+2015,2015-11-26,Chicago Bears,17,Green Bay Packers,13,Chicago Bears,
+2016,2016-11-24,Minnesota Vikings,13,Detroit Lions,16,Detroit Lions,Ford Field
+2016,2016-11-24,Washington Redskins,26,Dallas Cowboys,31,Dallas Cowboys,AT&T Stadium
+2016,2016-11-24,Pittsburgh Steelers,28,Indianapolis Colts,7,Pittsburgh Steelers,
+2017,2017-11-23,Minnesota Vikings,30,Detroit Lions,23,Minnesota Vikings,Ford Field
+2017,2017-11-23,Los Angeles Chargers,28,Dallas Cowboys,6,Los Angeles Chargers,AT&T Stadium
+2017,2017-11-23,New York Giants,10,Washington Redskins,20,Washington Redskins,
+2018,2018-11-22,Chicago Bears,23,Detroit Lions,16,Chicago Bears,Ford Field
+2018,2018-11-22,Washington Redskins,23,Dallas Cowboys,31,Dallas Cowboys,AT&T Stadium
+2018,2018-11-22,Atlanta Falcons,17,New Orleans Saints,31,New Orleans Saints,
+2019,2019-11-28,Chicago Bears,24,Detroit Lions,20,Chicago Bears,Ford Field
+2019,2019-11-28,Buffalo Bills,26,Dallas Cowboys,15,Buffalo Bills,AT&T Stadium
+2019,2019-11-28,New Orleans Saints,26,Atlanta Falcons,18,New Orleans Saints,
+2020,2020-11-26,Houston Texans,41,Detroit Lions,25,Houston Texans,Ford Field
+2020,2020-11-26,Washington Football Team,41,Dallas Cowboys,16,Washington Football Team,AT&T Stadium
+2021,2021-11-25,Chicago Bears,16,Detroit Lions,14,Chicago Bears,Ford Field
+2021,2021-11-25,Las Vegas Raiders,36,Dallas Cowboys,33,Las Vegas Raiders,AT&T Stadium
+2021,2021-11-25,Buffalo Bills,31,New Orleans Saints,6,Buffalo Bills,
+2022,2022-11-24,Buffalo Bills,28,Detroit Lions,25,Buffalo Bills,Ford Field
+2022,2022-11-24,New York Giants,20,Dallas Cowboys,28,Dallas Cowboys,AT&T Stadium
+2022,2022-11-24,New England Patriots,26,Minnesota Vikings,33,Minnesota Vikings,
+2023,2023-11-23,Green Bay Packers,29,Detroit Lions,22,Green Bay Packers,Ford Field
+2023,2023-11-23,Washington Commanders,10,Dallas Cowboys,45,Dallas Cowboys,AT&T Stadium
+2023,2023-11-23,San Francisco 49ers,31,Seattle Seahawks,13,San Francisco 49ers,
+2024,2024-11-28,Chicago Bears,20,Detroit Lions,23,Detroit Lions,Ford Field
+2024,2024-11-28,New York Giants,20,Dallas Cowboys,27,Dallas Cowboys,AT&T Stadium
+2024,2024-11-28,Miami Dolphins,17,Green Bay Packers,30,Green Bay Packers,
+2025,2025-11-27,Green Bay Packers,31,Detroit Lions,24,Green Bay Packers,Ford Field
+2025,2025-11-27,Kansas City Chiefs,28,Dallas Cowboys,31,Dallas Cowboys,AT&T Stadium
+2025,2025-11-27,Cincinnati Bengals,32,Baltimore Ravens,14,Cincinnati Bengals,
+2026,2026-11-26,Chicago Bears,,Detroit Lions,,,Ford Field
+2026,2026-11-26,Philadelphia Eagles,,Dallas Cowboys,,,AT&T Stadium
+2026,2026-11-26,Kansas City Chiefs,,Buffalo Bills,,,Highmark Stadium
